@@ -14,7 +14,7 @@
 
 ### 💻 what im working on right now
 - **brainstorming** trying to think of new projects
-- **tuneup** planning + refactoring to get it ready for self hosting 
+- **@tuneup** planning + refactoring to get it ready for self hosting 
 - **@zurisite1.5** implementing new ideas + refining
 
 ### 👩🏾‍💻 personal favorites
