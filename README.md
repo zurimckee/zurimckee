@@ -13,12 +13,13 @@
 - **databases & infrastructure:** cloudflare, mysql, railway, opensearch, docker
 
 ### 💻 what im working on right now
-- **@plantscan** fine-tuning imagenet model to recognize/diagnose plant health and species
 - **brainstorming** trying to think of new projects
+- **tuneup** planning + refactoring to get it ready for self hosting 
 - **@zurisite1.5** implementing new ideas + refining
 
 ### 👩🏾‍💻 personal favorites
 - **@agenticliragprog** - research project on rag methods for local coding models
+- **@plantscan** fine-tuning dinov2 model to recognize plant species
 - **@tuneup** - personal streaming service
 - **@parking-plus-pid** - interactive data management/visualization dashboard for parking management service
 - **@zurisite1.5** - personal portfolio
